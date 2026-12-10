@@ -22,8 +22,9 @@
 .main-gradient {
     background: linear-gradient(
         to bottom,
-        #9743ff,
-        #7145a0
+        var(--bs-accent-bg-subtle),
+        var(--bs-accent-bg-muted),
+        var(--bs-accent-bg)
     );
 
     min-height: 100vh;
