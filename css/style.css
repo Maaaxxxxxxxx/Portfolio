@@ -31,6 +31,18 @@
     padding: 2rem;
 }
 
+.main-gradient {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card {
+    background-color: transparent;
+    border: 3px solid var(--bs-accent-border);;
+}
+
 /*h1{
   color: var(--text-primary);
   margin: 10px;
