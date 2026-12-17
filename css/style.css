@@ -38,10 +38,22 @@
     justify-content: center;
 }
 
-.card {
+.main-gradient h1 {
+    color: var(--bs-accent-bg);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+}
+
+.main-gradient img {
+    margin-bottom: 20px;
+}
+
+/*.card {
     background-color: transparent;
     border: 3px solid var(--bs-accent-border);;
-}
+}*/
 
 /*h1{
   color: var(--text-primary);
