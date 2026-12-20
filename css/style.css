@@ -44,10 +44,25 @@
     justify-content: center;
     margin-bottom: 3rem;
     margin-top: 2rem;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.651);
 }
 
 .main-gradient img {
     margin-bottom: 20px;
+}
+
+.card {
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+}
+
+.form-control:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+    outline: none;
+}
+
+.form-floating > label::after {
+    background-color: transparent !important;
 }
 
 /*.card {
