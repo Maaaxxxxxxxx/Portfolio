@@ -65,6 +65,48 @@
     background-color: transparent !important;
 }
 
+.github {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 750px) {
+    h3 {
+        font-size: 1.2rem;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    img {
+        width: 150px;
+        height: 150px;
+    }
+}
+@media (max-width: 600px) {
+    h3 {
+        font-size: 1rem;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 400px) {
+    h3 {
+        font-size: 0.8rem;
+    }
+    h1 {
+        font-size: 1.2rem;
+    }
+    img {
+        width: 90px;
+        height: 90px;
+    }
+}
+
 /*.card {
     background-color: transparent;
     border: 3px solid var(--bs-accent-border);;
